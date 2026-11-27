@@ -1,0 +1,3 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+EC45	ECOG	uV	n/a	n/a	1000	good	n/a
+EC46	ECOG	uV	n/a	n/a	1000	good	n/a

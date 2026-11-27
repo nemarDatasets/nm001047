@@ -1,0 +1,8 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+Oc17	ECOG	uV	n/a	n/a	2048	good	n/a
+Oc18	ECOG	uV	n/a	n/a	2048	good	n/a
+Oc20	ECOG	uV	n/a	n/a	2048	good	n/a
+Oc25	ECOG	uV	n/a	n/a	2048	good	n/a
+Oc26	ECOG	uV	n/a	n/a	2048	good	n/a
+Oc27	ECOG	uV	n/a	n/a	2048	good	n/a
+Oc28	ECOG	uV	n/a	n/a	2048	good	n/a

@@ -1,0 +1,24 @@
+{
+  "TaskName": "soc",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": {
+    "PreprocessedDerivative": {
+      "Description": "Preprocessed visual-cortex channels from derivatives/preprocessing/*_ieeg_preproc.mat (original raw channel count in source BIDS JSON)"
+    }
+  },
+  "iEEGReference": "intracranial",
+  "RecordingDuration": 284.391,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 2,
+  "Manufacturer": "Tucker Davis Technologies",
+  "InstitutionName": "Stanford Hospital and Clinics",
+  "InstitutionAddress": "300 Pasteur Dr, Stanford, CA 94305",
+  "iEEGPlacementScheme": "right surface and depth",
+  "Instructions": "look at the dot on the left of the screen and press the button when it changes color",
+  "TaskDescription": "86 visual patterns from second order contrast paper by Kay et al., 2013 PLOS Comp Biol"
+}

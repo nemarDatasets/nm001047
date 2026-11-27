@@ -1,0 +1,25 @@
+{
+  "Name": "An image-computable model for the stimulus selectivity of gamma oscillations.",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "License": "CC-BY-4.0",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.7554/eLife.47035",
+    "https://osf.io/eqjxb/",
+    "https://doi.org/10.7554/elife.47035"
+  ],
+  "EthicsApprovals": [
+    "Ethics Human subjects: Subjects gave informed consent and the study was approved by the Institutional Review Board (IRB) at Stanford University (11354) and the Medisch Ethische Toetsingscommissie Utrecht (METC Utrecht) at the UMC Utrecht (14-420) in accordance with the 2013 provisions of the Declaration of Helsinki. Subjects gave informed consent and the study was approved by the Stanford University IRB and the ethics committee at the University Medical Center Utrecht in accordance with the 2013 provisions of the Declaration of Helsinki. (pmc_html:PMC6839904 (doi:10.7554/elife.47035))"
+  ],
+  "Version": "1.0.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/eqjxb/",
+      "DOI": "doi:10.17605/osf.io/eqjxb"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

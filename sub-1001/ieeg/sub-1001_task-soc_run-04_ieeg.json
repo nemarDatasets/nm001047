@@ -1,0 +1,24 @@
+{
+  "TaskName": "soc",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "PreprocessedDerivative": {
+      "Description": "Preprocessed visual-cortex channels from derivatives/preprocessing/*_ieeg_preproc.mat (original raw channel count in source BIDS JSON)"
+    }
+  },
+  "iEEGReference": "mastoid",
+  "RecordingDuration": 337.21875,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 7,
+  "Manufacturer": "Micromed",
+  "InstitutionName": "UMC Utrecht",
+  "InstitutionAddress": "Heidelberglaan 100, Utrecht, The Netherlands",
+  "iEEGPlacementScheme": "right occipital temporal surface",
+  "Instructions": "look at the dot in the center of the screen and press the button when it changes color",
+  "TaskDescription": "86 visual patterns from second order contrast paper by Kay et al., 2013 PLOS Comp Biol"
+}

@@ -1,0 +1,7 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+EC107	ECOG	uV	n/a	n/a	1000	good	n/a
+EC108	ECOG	uV	n/a	n/a	1000	good	n/a
+EC109	ECOG	uV	n/a	n/a	1000	good	n/a
+EC115	ECOG	uV	n/a	n/a	1000	good	n/a
+EC120	ECOG	uV	n/a	n/a	1000	good	n/a
+EC121	ECOG	uV	n/a	n/a	1000	good	n/a

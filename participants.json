@@ -1,0 +1,19 @@
+{
+  "species": {
+    "Description": "Binomial species name"
+  },
+  "age": {
+    "Description": "Age in years at recording",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
+  },
+  "handedness": {
+    "Description": "Participant handedness"
+  }
+}
