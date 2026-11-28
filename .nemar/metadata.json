@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An image-computable model for the stimulus selectivity of gamma oscillations.",
-  "description": "A BIDS-formatted intracranial EEG (iEEG) dataset supporting an image-computable model of stimulus selectivity in visual cortex gamma oscillations. Recordings were collected from human participants at Stanford University and UMC Utrecht. The data accompany a study that models how visual stimulus properties drive gamma-band responses.",
+  "description": "Electrocorticography (ECoG) recordings from three patients viewing 86 static grey-scale spatial patterns, each shown for 500 ms followed by a 500 ms grey screen. The dataset is a derivative copy of the authors' preprocessed runs, limited to the visual-cortex electrodes (2 to 7 channels per participant) analysed in the original study. It supports modeling of the stimulus selectivity of gamma oscillations in visual cortex with an image-computable model.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Dora Hermes": {
@@ -22,9 +22,18 @@
     },
     "Kendrick Kay": {
       "orcid": "0000-0001-6604-9155"
-    }
+    },
+    "Natalia Petridou": {}
   },
   "keywords": [
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "ECoG"
+    },
     {
       "term": "iEEG"
     },
@@ -35,15 +44,10 @@
       "term": "visual cortex"
     },
     {
-      "term": "stimulus selectivity"
+      "term": "spatial patterns"
     },
     {
-      "term": "computational model"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "image-computable model"
     }
   ],
   "related_identifiers": [
@@ -84,5 +88,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ab3c10f7ec53fafa57be172fe1379656496e2036466baeb2df7433b0ed0e67a5"
+  "methods_description": "Intracranial ECoG was recorded from patients viewing static grey-scale spatial patterns (500 ms stimulus, 500 ms grey screen). The authors' preprocessed runs were converted to BrainVision format with BIDS sidecars, without additional filtering, re-referencing or resampling.",
+  "source_hash": "aa457ee821c6ba2139c6d40785617b7e6aa57b46394bd186d5c8929d863fa9a7"
 }
