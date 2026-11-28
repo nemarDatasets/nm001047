@@ -1,56 +1,29 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
-  "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
-  },
-  "related_identifiers": [
-    {
-      "identifier": "10.17605/osf.io/eqjxb",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.7554/eLife.47035",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.7554/elife.47035",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001047",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001047",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
+  "pipeline_stage": "validated",
   "title": "An image-computable model for the stimulus selectivity of gamma oscillations.",
+  "description": "A BIDS-formatted intracranial EEG (iEEG) dataset supporting an image-computable model of stimulus selectivity in visual cortex gamma oscillations. Recordings were collected from human participants at Stanford University and UMC Utrecht. The data accompany a study that models how visual stimulus properties drive gamma-band responses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "109 MB (25 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "A BIDS-formatted intracranial EEG (iEEG) dataset accompanying a study of an image-computable model for the stimulus selectivity of gamma oscillations in human visual cortex (Hermes et al., 2019, eLife). Recordings were obtained from human participants undergoing iEEG monitoring at Stanford University and UMC Utrecht, and the dataset supports modeling how gamma-band responses depend on image properties. Data collection was approved by the Stanford University IRB and the METC Utrecht, and participants gave informed consent. It is a re-release of the original OSF project (GammaOVModel) under CC-BY-4.0.",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Dora Hermes": {
+      "orcid": "0000-0002-8683-8909"
+    },
+    "Jonathan Winawer": {
+      "orcid": "0000-0001-7475-5586",
+      "affiliations": [
+        {
+          "name": "New York University",
+          "identifier": "https://ror.org/0190ak572",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Kendrick Kay": {
+      "orcid": "0000-0001-6604-9155"
+    }
+  },
   "keywords": [
     {
       "term": "iEEG"
@@ -68,16 +41,48 @@
       "term": "computational model"
     },
     {
-      "term": "ECoG"
-    },
-    {
-      "term": "population receptive field"
-    },
-    {
       "term": "Electrocorticography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     }
   ],
-  "source_hash": "7aec28e82751a918eb18ed038df6f110f212c9d96db53ebca151c344d8ab5a98"
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/eqjxb",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7554/eLife.47035",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001047",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001047",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "109 MB (25 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "ab3c10f7ec53fafa57be172fe1379656496e2036466baeb2df7433b0ed0e67a5"
 }
