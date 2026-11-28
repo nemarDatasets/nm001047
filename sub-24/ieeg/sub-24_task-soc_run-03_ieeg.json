@@ -3,18 +3,18 @@
   "SamplingFrequency": 1000.0,
   "PowerLineFrequency": 60,
   "SoftwareFilters": {
-    "PreprocessedDerivative": {
-      "Description": "Preprocessed visual-cortex channels from derivatives/preprocessing/*_ieeg_preproc.mat (original raw channel count in source BIDS JSON)"
+    "SourceAuthorsPreprocessing": {
+      "Description": "Signals come from the source release's derivatives/preprocessing/*_ieeg_preproc.mat (authors' preprocessing; see https://github.com/dorahermes/Paper_Hermes_2019_eLife). Only the electrodes the authors included are present."
     }
   },
   "iEEGReference": "intracranial",
   "RecordingDuration": 284.391,
   "RecordingType": "continuous",
   "EEGChannelCount": 0,
-  "ECOGChannelCount": 0,
+  "ECOGChannelCount": 2,
   "SEEGChannelCount": 0,
   "DBSChannelCount": 0,
-  "MiscChannelCount": 2,
+  "MiscChannelCount": 0,
   "Manufacturer": "Tucker Davis Technologies",
   "InstitutionName": "Stanford Hospital and Clinics",
   "InstitutionAddress": "300 Pasteur Dr, Stanford, CA 94305",

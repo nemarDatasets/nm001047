@@ -3,18 +3,18 @@
   "SamplingFrequency": 2048.0,
   "PowerLineFrequency": 50,
   "SoftwareFilters": {
-    "PreprocessedDerivative": {
-      "Description": "Preprocessed visual-cortex channels from derivatives/preprocessing/*_ieeg_preproc.mat (original raw channel count in source BIDS JSON)"
+    "SourceAuthorsPreprocessing": {
+      "Description": "Signals come from the source release's derivatives/preprocessing/*_ieeg_preproc.mat (authors' preprocessing; see https://github.com/dorahermes/Paper_Hermes_2019_eLife). Only the electrodes the authors included are present."
     }
   },
   "iEEGReference": "mastoid",
   "RecordingDuration": 295.90625,
   "RecordingType": "continuous",
   "EEGChannelCount": 0,
-  "ECOGChannelCount": 0,
+  "ECOGChannelCount": 7,
   "SEEGChannelCount": 0,
   "DBSChannelCount": 0,
-  "MiscChannelCount": 7,
+  "MiscChannelCount": 0,
   "Manufacturer": "Micromed",
   "InstitutionName": "UMC Utrecht",
   "InstitutionAddress": "Heidelberglaan 100, Utrecht, The Netherlands",

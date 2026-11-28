@@ -1,20 +1,20 @@
 {
   "Name": "An image-computable model for the stimulus selectivity of gamma oscillations.",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "Authors": [
     "Dora Hermes",
-    "Jonathan Winawer",
-    "Kendrick Kay"
+    "Natalia Petridou",
+    "Kendrick Kay",
+    "Jonathan Winawer"
   ],
   "License": "CC-BY-4.0",
   "ReferencesAndLinks": [
     "https://doi.org/10.7554/eLife.47035",
-    "https://osf.io/eqjxb/",
-    "https://doi.org/10.7554/elife.47035"
+    "https://osf.io/eqjxb/"
   ],
   "EthicsApprovals": [
-    "Ethics Human subjects: Subjects gave informed consent and the study was approved by the Institutional Review Board (IRB) at Stanford University (11354) and the Medisch Ethische Toetsingscommissie Utrecht (METC Utrecht) at the UMC Utrecht (14-420) in accordance with the 2013 provisions of the Declaration of Helsinki. Subjects gave informed consent and the study was approved by the Stanford University IRB and the ethics committee at the University Medical Center Utrecht in accordance with the 2013 provisions of the Declaration of Helsinki. (pmc_html:PMC6839904 (doi:10.7554/elife.47035))"
+    "Subjects gave informed consent and the study was approved by the Institutional Review Board (IRB) at Stanford University (11354) and the Medisch Ethische Toetsingscommissie Utrecht (METC Utrecht) at the UMC Utrecht (14-420) in accordance with the 2013 provisions of the Declaration of Helsinki. Subjects gave informed consent and the study was approved by the Stanford University IRB and the ethics committee at the University Medical Center Utrecht in accordance with the 2013 provisions of the Declaration of Helsinki."
   ],
   "Version": "1.0.0",
   "SourceDatasets": [
@@ -23,5 +23,15 @@
       "DOI": "doi:10.17605/osf.io/eqjxb"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Source authors' preprocessing (Hermes et al., eLife 2019)",
+      "Description": "The signals are the source release's derivatives/preprocessing/*_ieeg_preproc.mat files: the visual-cortex electrodes selected by the authors, after the authors' preprocessing. Code: https://github.com/dorahermes/Paper_Hermes_2019_eLife"
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Conversion of the source files to BrainVision (IEEE float32) with BIDS sidecars; no filtering, re-referencing or resampling was applied in this step."
+    }
+  ]
 }

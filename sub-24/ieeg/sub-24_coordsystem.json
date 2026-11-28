@@ -1,5 +1,7 @@
 {
   "iEEGCoordinateSystem": "Other",
-  "iEEGCoordinateUnits": "n/a",
-  "iEEGCoordinateSystemDescription": "Electrode coordinates are not provided in the source release."
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "Native: coordinates in the participant's own T1-weighted MRI space, as given in the source electrodes.tsv.",
+  "iEEGCoordinateProcessingDescription": "surface_projection",
+  "iEEGCoordinateProcessingReference": "Hermes et al., 2010 JNeuroMeth"
 }

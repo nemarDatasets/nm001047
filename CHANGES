@@ -1,2 +1,6 @@
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+  - 2026-11-28: Electrode coordinates carried over from the source electrodes.tsv (sub-19 6/6, sub-24 2/2, sub-1001 7/7); coordsystem.json from the source.
+  - 2026-11-28: DatasetType set to derivative with GeneratedBy: the signals are the authors' preprocessed, channel-selected runs.
+  - 2026-11-28: Authors set to the four authors named in the source dataset_description.json; channel counts consistent with channels.tsv (12 files).
+  - 2026-11-28: README rewritten from the source README and paper.
