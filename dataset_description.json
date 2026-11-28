@@ -3,7 +3,9 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
-    "Original Dataset Authors (see SourceDatasets)"
+    "Dora Hermes",
+    "Jonathan Winawer",
+    "Kendrick Kay"
   ],
   "License": "CC-BY-4.0",
   "ReferencesAndLinks": [
