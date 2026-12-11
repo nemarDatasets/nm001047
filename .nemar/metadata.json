@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "GammaOVModel: preprocessed human ECoG responses to grayscale visual patterns",
-  "description": "Electrocorticography (ECoG) recordings from three patients viewing 86 static grey-scale spatial patterns, each shown for 500 ms followed by a 500 ms grey screen. The data were collected to develop an image-computable model of the stimulus selectivity of gamma oscillations in visual cortex. This BIDS derivative holds the authors' preprocessed runs for the visual-cortex electrodes they analysed (2 to 7 channels per participant).",
-  "methods_description": "Intracranial ECoG was recorded from three patients viewing static grey-scale spatial patterns (500 ms stimulus, 500 ms grey screen). The authors' preprocessed signals from selected visual-cortex electrodes were converted to BrainVision format with BIDS sidecars. No filtering, re-referencing or resampling was applied during conversion.",
+  "description": "Preprocessed electrocorticography (ECoG) recordings from three patients viewing 86 static grayscale spatial patterns, each shown for 500 ms followed by a 500 ms grey screen. The derivative release contains the original authors' preprocessed runs for 2 to 7 visual-cortex electrodes per participant, converted to BrainVision format with BIDS sidecars. It supports modeling of the stimulus selectivity of gamma oscillations in human visual cortex.",
+  "methods_description": "Intracranial ECoG was recorded from patients viewing 86 grayscale spatial patterns (500 ms stimulus, 500 ms grey screen). Visual-cortex electrodes were selected and preprocessed by the original authors. The preprocessed signals were converted to BrainVision float32 without further filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,24 +28,24 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "ECoG"
     },
     {
-      "term": "ECoG"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "gamma oscillations"
     },
     {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+      "term": "visual cortex"
     },
     {
       "term": "spatial patterns"
     },
     {
-      "term": "computational model"
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -80,11 +80,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "66091fede6c136b22a4e765b6b02bfb32617126044d2c6235406289f25af6925"
+  "source_hash": "a74e205cba9f7b1e1079f7740d640504a1b55f606843075eed5b2dec92743c13"
 }
