@@ -1,4 +1,4 @@
-# An image-computable model for the stimulus selectivity of gamma oscillations.
+# GammaOVModel: preprocessed human ECoG responses to grayscale visual patterns
 
 ## What this dataset is
 
@@ -7,7 +7,7 @@ Electrocorticography from three patients viewing 86 static grey-scale spatial pa
 
 ## Citation and contact
 
-Dora Hermes, Natalia Petridou, Kendrick Kay, Jonathan Winawer. "An image-computable model for the stimulus selectivity of gamma oscillations.". https://osf.io/eqjxb/. This deposit is a signal-identical BIDS conversion of that release.
+Dora Hermes, Natalia Petridou, Kendrick Kay, Jonathan Winawer. OSF dataset release: "GammaOVModel" (https://doi.org/10.17605/osf.io/eqjxb, Version 1, CC-BY-4.0). Associated publication: Hermes et al. (2019), "An image-computable model for the stimulus selectivity of gamma oscillations", eLife 8:e47035 (https://doi.org/10.7554/eLife.47035).
 
 ## Source and license
 
@@ -41,4 +41,4 @@ Cite: Hermes D, Petridou N, Kay K, Winawer J. 2019. An image-computable model fo
 
 ## At a glance
 
-- 3 participant(s); task(s): soc (conversion is signal-identical; details in Conversion above).
+- 3 participant(s); task(s): soc.

@@ -1,1 +1,23 @@
-/annex/objects/SHA256E-s475--ad525c4319c77995ea5a6098d4ab588dce80aad166a33d49c72e1c329060a731.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written by nemar_digestion ieeg_adapter
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-1001_task-soc_run-01_ieeg.eeg
+MarkerFile=sub-1001_task-soc_run-01_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=7
+SamplingInterval=488.281
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=Oc17,,1,µV
+Ch2=Oc18,,1,µV
+Ch3=Oc20,,1,µV
+Ch4=Oc25,,1,µV
+Ch5=Oc26,,1,µV
+Ch6=Oc27,,1,µV
+Ch7=Oc28,,1,µV

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "An image-computable model for the stimulus selectivity of gamma oscillations.",
+  "title": "GammaOVModel: preprocessed human ECoG responses to grayscale visual patterns",
   "description": "Electrocorticography (ECoG) recordings from three patients viewing 86 static grey-scale spatial patterns, each shown for 500 ms followed by a 500 ms grey screen. The data were collected to develop an image-computable model of the stimulus selectivity of gamma oscillations in visual cortex. This BIDS derivative holds the authors' preprocessed runs for the visual-cortex electrodes they analysed (2 to 7 channels per participant).",
   "methods_description": "Intracranial ECoG was recorded from three patients viewing static grey-scale spatial patterns (500 ms stimulus, 500 ms grey screen). The authors' preprocessed signals from selected visual-cortex electrodes were converted to BrainVision format with BIDS sidecars. No filtering, re-referencing or resampling was applied during conversion.",
   "license": "CC-BY-4.0",
