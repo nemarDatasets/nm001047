@@ -16,7 +16,7 @@
   "EthicsApprovals": [
     "Subjects gave informed consent and the study was approved by the Institutional Review Board (IRB) at Stanford University (11354) and the Medisch Ethische Toetsingscommissie Utrecht (METC Utrecht) at the UMC Utrecht (14-420) in accordance with the 2013 provisions of the Declaration of Helsinki. Subjects gave informed consent and the study was approved by the Stanford University IRB and the ethics committee at the University Medical Center Utrecht in accordance with the 2013 provisions of the Declaration of Helsinki."
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "SourceDatasets": [
     {
       "URL": "https://osf.io/eqjxb/",

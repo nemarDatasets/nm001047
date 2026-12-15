@@ -1,3 +1,6 @@
+1.0.4 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.3 2026-12-11
   - Set descriptive Name "GammaOVModel: preprocessed human ECoG responses to grayscale visual patterns" in dataset_description.json, README heading, .nemar/metadata.json, and NeuralReport per denial UID 222381.
   - Separated OSF dataset citation (10.17605/osf.io/eqjxb, pinned Version="1") from the eLife 2019 paper citation (10.7554/eLife.47035), scrubbed README boilerplate, and added .gitattributes + LICENSE.
