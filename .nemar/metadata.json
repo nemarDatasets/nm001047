@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "GammaOVModel: preprocessed human ECoG responses to grayscale visual patterns",
-  "description": "Preprocessed electrocorticography (ECoG) recordings from three patients viewing 86 static grayscale spatial patterns, each shown for 500 ms followed by a 500 ms grey screen. The derivative release contains the original authors' preprocessed runs for 2 to 7 visual-cortex electrodes per participant, converted to BrainVision format with BIDS sidecars. It supports modeling of the stimulus selectivity of gamma oscillations in human visual cortex.",
-  "methods_description": "Intracranial ECoG was recorded from patients viewing 86 grayscale spatial patterns (500 ms stimulus, 500 ms grey screen). Visual-cortex electrodes were selected and preprocessed by the original authors. The preprocessed signals were converted to BrainVision float32 without further filtering, re-referencing or resampling.",
+  "description": "Preprocessed electrocorticography (ECoG) recordings from three patients viewing 86 static grayscale spatial patterns, each shown for 500 ms followed by 500 ms of grey screen. The derivative dataset contains the original authors' preprocessed runs for 2 to 7 visual-cortex electrodes per participant. It was released to support an image-computable model of stimulus selectivity of gamma oscillations.",
+  "methods_description": "ECoG was recorded from patients viewing static grayscale patterns (500 ms stimulus, 500 ms grey screen). The authors' preprocessed visual-cortex electrode signals were converted to BrainVision format with BIDS sidecars. No additional filtering, re-referencing or resampling was applied during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,12 +28,15 @@
   },
   "keywords": [
     {
-      "term": "ECoG"
-    },
-    {
       "term": "Electrocorticography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "iEEG"
     },
     {
       "term": "gamma oscillations"
@@ -42,10 +45,7 @@
       "term": "visual cortex"
     },
     {
-      "term": "spatial patterns"
-    },
-    {
-      "term": "iEEG"
+      "term": "visual stimulus patterns"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a74e205cba9f7b1e1079f7740d640504a1b55f606843075eed5b2dec92743c13"
+  "source_hash": "ce0420d2bb7a18e4de1015106f6243d4562321394d0e3bc30d97276983913196"
 }
