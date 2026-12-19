@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-Electrocorticography from three patients viewing 86 static grey-scale spatial patterns (500 ms stimulus, 500 ms grey screen), released with Hermes, Petridou, Kay & Winawer, eLife 2019. This copy is derived data: it holds the authors' preprocessed runs (`derivatives/preprocessing/*_ieeg_preproc.mat`) for the visual-cortex electrodes they analysed (2 to 7 channels per participant), not the full raw grids.
+Electrocorticography from three patients viewing 86 static grey-scale spatial patterns (500 ms stimulus, 500 ms grey screen), released with Hermes, Petridou, Kay & Winawer, eLife 2019. This copy is derived data: it holds the authors' preprocessed runs (`the upstream OSF source release (this copy holds their BrainVision conversion under `sub-*/ieeg/`)`) for the visual-cortex electrodes they analysed (2 to 7 channels per participant), not the full raw grids.
 
 
 ## Citation and contact

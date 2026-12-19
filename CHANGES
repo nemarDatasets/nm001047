@@ -1,4 +1,4 @@
-1.0.4 2026-12-15
+1.0.4 2026-12-19
   - Bumped version and updated CHANGES date to 2026-12-15.
 
 1.0.3 2026-12-11
@@ -24,3 +24,4 @@
   - 2026-11-28: DatasetType set to derivative with GeneratedBy: the signals are the authors' preprocessed, channel-selected runs.
   - 2026-11-28: Authors set to the four authors named in the source dataset_description.json; channel counts consistent with channels.tsv (12 files).
   - 2026-11-28: README rewritten from the source README and paper.
+  - Clarified in README that preprocessed .mat files are in the OSF source and BrainVision files are under sub-*/ieeg/.
