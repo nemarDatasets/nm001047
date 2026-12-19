@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "GammaOVModel: preprocessed human ECoG responses to grayscale visual patterns",
-  "description": "Preprocessed electrocorticography (ECoG) recordings from three patients viewing 86 static grayscale spatial patterns, each shown for 500 ms followed by 500 ms of grey screen. The derivative dataset contains the original authors' preprocessed runs for 2 to 7 visual-cortex electrodes per participant. It was released to support an image-computable model of stimulus selectivity of gamma oscillations.",
-  "methods_description": "ECoG was recorded from patients viewing static grayscale patterns (500 ms stimulus, 500 ms grey screen). The authors' preprocessed visual-cortex electrode signals were converted to BrainVision format with BIDS sidecars. No additional filtering, re-referencing or resampling was applied during conversion.",
+  "description": "This dataset contains preprocessed human electrocorticography (ECoG) recordings from three patients viewing 86 static grayscale spatial patterns, each shown for 500 ms followed by a 500 ms grey screen. It is a derivative release of the authors' preprocessed data, limited to 2 to 7 visual-cortex electrodes per participant, and converted to BrainVision format with BIDS sidecars. The data support modeling of stimulus selectivity of gamma oscillations in human visual cortex.",
+  "methods_description": "ECoG was recorded from three patients viewing 86 static grayscale spatial patterns (500 ms stimulus, 500 ms grey screen). The authors' preprocessed visual-cortex electrode signals were converted to BrainVision float32 format with BIDS sidecars. No additional filtering, re-referencing or resampling was applied in the conversion. Electrode coordinates are in participant-native MRI space (mm).",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -45,7 +45,7 @@
       "term": "visual cortex"
     },
     {
-      "term": "visual stimulus patterns"
+      "term": "spatial patterns"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ce0420d2bb7a18e4de1015106f6243d4562321394d0e3bc30d97276983913196"
+  "source_hash": "b4f390c19f9c7de412f3cda18368c5ba1d9ffb4b06ad3462c32a121cf7ebfe5e"
 }
