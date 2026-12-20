@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "GammaOVModel: preprocessed human ECoG responses to grayscale visual patterns",
-  "description": "This dataset contains preprocessed human electrocorticography (ECoG) recordings from three patients viewing 86 static grayscale spatial patterns, each shown for 500 ms followed by a 500 ms grey screen. It is a derivative release of the authors' preprocessed data, limited to 2 to 7 visual-cortex electrodes per participant, and converted to BrainVision format with BIDS sidecars. The data support modeling of stimulus selectivity of gamma oscillations in human visual cortex.",
-  "methods_description": "ECoG was recorded from three patients viewing 86 static grayscale spatial patterns (500 ms stimulus, 500 ms grey screen). The authors' preprocessed visual-cortex electrode signals were converted to BrainVision float32 format with BIDS sidecars. No additional filtering, re-referencing or resampling was applied in the conversion. Electrode coordinates are in participant-native MRI space (mm).",
+  "description": "This dataset contains preprocessed human electrocorticography (ECoG) recordings from three patients viewing 86 static grayscale spatial patterns, each shown for 500 ms followed by a 500 ms grey screen. It is a derivative copy of the authors' preprocessed visual-cortex electrode data (2 to 7 channels per participant), converted to BrainVision with BIDS sidecars. The data support modeling the stimulus selectivity of gamma oscillations in visual cortex.",
+  "methods_description": "ECoG was recorded from three patients viewing 86 static grayscale patterns (500 ms stimulus, 500 ms grey screen). The authors' preprocessed runs for selected visual-cortex electrodes were converted to BrainVision format without additional filtering, re-referencing or resampling. Electrode coordinates are in participant-native MRI space (mm).",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,8 +29,7 @@
   "keywords": [
     {
       "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "ECoG"
@@ -42,10 +41,11 @@
       "term": "gamma oscillations"
     },
     {
-      "term": "visual cortex"
+      "term": "Visual Cortex",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "spatial patterns"
+      "term": "visual stimulation"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b4f390c19f9c7de412f3cda18368c5ba1d9ffb4b06ad3462c32a121cf7ebfe5e"
+  "source_hash": "9b6d24f2a625b3cf231010adb0e0731dcfe3ca420de41e307f6c2de3df510366"
 }
