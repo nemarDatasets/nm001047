@@ -1,5 +1,6 @@
 1.0.4 2026-12-19
-  - Bumped version and updated CHANGES date to 2026-12-15.
+  - Bumped version and updated CHANGES date to 2026-12-19.
+  - Clarified in README that preprocessed .mat files are in the OSF source and BrainVision files are under sub-*/ieeg/.
 
 1.0.3 2026-12-11
   - Set descriptive Name "GammaOVModel: preprocessed human ECoG responses to grayscale visual patterns" in dataset_description.json, README heading, .nemar/metadata.json, and NeuralReport per denial UID 222381.
@@ -18,10 +19,9 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-11-27
+1.0.0 2026-11-28
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
   - 2026-11-28: Electrode coordinates carried over from the source electrodes.tsv (sub-19 6/6, sub-24 2/2, sub-1001 7/7); coordsystem.json from the source.
   - 2026-11-28: DatasetType set to derivative with GeneratedBy: the signals are the authors' preprocessed, channel-selected runs.
   - 2026-11-28: Authors set to the four authors named in the source dataset_description.json; channel counts consistent with channels.tsv (12 files).
   - 2026-11-28: README rewritten from the source README and paper.
-  - Clarified in README that preprocessed .mat files are in the OSF source and BrainVision files are under sub-*/ieeg/.
